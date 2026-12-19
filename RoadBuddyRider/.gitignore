@@ -1,0 +1,16 @@
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+.externalNativeBuild/
+.cxx/
+captures/
+
+app/google-services.json
+
+# Proprietary fonts
+app/src/main/res/font/uber_move.ttf
+app/src/main/res/font/uber_move_bold.ttf

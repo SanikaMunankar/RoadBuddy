@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+**/build/
+
+# Local configuration
+**/local.properties
+
+# Firebase configuration
+**/google-services.json
+
+# Android Studio
+.idea/
+**/*.iml
+
+# Proprietary fonts
+**/app/src/main/res/font/uber_move.ttf
+**/app/src/main/res/font/uber_move_bold.ttf
+
+# Other generated files
+.DS_Store
+.externalNativeBuild/
+.cxx/
+captures/
