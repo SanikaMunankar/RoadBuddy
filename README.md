@@ -55,7 +55,3 @@ Each application is maintained as a separate Android project within this reposit
 Firebase configuration files, API keys, and other credentials are not included in this repository.
 
 To configure the applications for local use, add your own Firebase project configuration and a restricted Google Maps API key.
-
-The proprietary Uber Move font files are also excluded.
-
-**Note:** The applications are not ready to run immediately after cloning because the required configuration files and fonts are not included.
