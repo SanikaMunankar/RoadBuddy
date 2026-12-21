@@ -90,8 +90,12 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 
 ```text
 RoadBuddy/
-├── RoadBuddy/          # Driver App
-└── RoadBuddyRider/     # Rider App
+├── RoadBuddy/              # Driver App
+├── RoadBuddyRider/         # Rider App
+├── screenshots/
+│   ├── driver/             # Driver App screenshots
+│   └── rider/              # Rider App screenshots
+└── README.md
 ```
 
 Each application is maintained as a separate Android project within this repository.
