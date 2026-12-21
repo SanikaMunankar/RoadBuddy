@@ -53,22 +53,21 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 
 ### Driver App
 
-| Login | Registration |
-|:---:|:---:|
-| ![Driver Login](screenshots/driver/driver-login1.png) | ![Driver Login](screenshots/driver/driver-login2.png) | ![Driver Login](screenshots/driver/driver-login3.png) | ![Driver Registration](screenshots/driver/driver-registration.png) |
+| Login 1 | Login 2 | Login 3 |
+|:---:|:---:|:---:|
+| ![Driver Login 1](screenshots/driver/driver-login1.png) | ![Driver Login 2](screenshots/driver/driver-login2.png) | ![Driver Login 3](screenshots/driver/driver-login3.png) |
 
-| Home Screen | Incoming Ride Request |
-|:---:|:---:|
-| ![Driver Home](screenshots/driver/driver-home.png) | ![Ride Request](screenshots/driver/driver-request-ride.png) |
+| Registration | Home Screen | Incoming Ride Request |
+|:---:|:---:|:---:|
+| ![Driver Registration](screenshots/driver/driver-registration.png) | ![Driver Home](screenshots/driver/driver-home.png) | ![Ride Request](screenshots/driver/driver-request-ride.png) |
 
-| Accepting Ride | Starting Ride |
-|:---:|:---:|
-| ![Accepting Ride](screenshots/driver/driver-accept-ride.png) | ![Starting Ride](screenshots/driver/driver-start-ride1.png) | ![Starting Ride](screenshots/driver/driver-start-ride2.png) | ![Starting Ride](screenshots/driver/driver-start-ride3.png) |
+| Accepting Ride | Starting Ride 1 | Starting Ride 2 |
+|:---:|:---:|:---:|
+| ![Accepting Ride](screenshots/driver/driver-accept-ride.png) | ![Starting Ride 1](screenshots/driver/driver-start-ride1.png) | ![Starting Ride 2](screenshots/driver/driver-start-ride2.png) |
 
-| Completing Ride |
-|:---:|
-| ![Completing Ride](screenshots/driver/driver-ride-complete1.png) | ![Completing Ride](screenshots/driver/driver-ride-complete2.png) |
-
+| Starting Ride 3 | Completing Ride 1 | Completing Ride 2 |
+|:---:|:---:|:---:|
+| ![Starting Ride 3](screenshots/driver/driver-start-ride3.png) | ![Completing Ride 1](screenshots/driver/driver-ride-complete1.png) | ![Completing Ride 2](screenshots/driver/driver-ride-complete2.png) |
 
 ## Technologies Used
 
