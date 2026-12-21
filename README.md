@@ -37,7 +37,7 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 
 | Nearby Drivers | Driver Details |
 |:---:|:---:|
-| ![Nearby Drivers](IMAGE_URL_5) | ![Driver Details](IMAGE_URL_6) |
+| ![Nearby Drivers](screenshots/rider/rider-available-drivers) | ![Driver Details](screenshots/rider/rider-driver-info1) | ![Driver Details](screenshots/rider/rider-driver-info2) | ![Driver Details](screenshots/rider/rider-driver-info3) |
 
 | Ride Booking | Ride Tracking |
 |:---:|:---:|
