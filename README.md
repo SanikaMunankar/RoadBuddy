@@ -59,15 +59,16 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 
 | Home Screen | Incoming Ride Request |
 |:---:|:---:|
-| ![Driver Home](IMAGE_URL_12) | ![Ride Request](IMAGE_URL_13) |
+| ![Driver Home](screenshots/driver/driver-home.png) | ![Ride Request](screenshots/driver/driver-request-ride.png) |
 
 | Accepting Ride | Starting Ride |
 |:---:|:---:|
-| ![Accepting Ride](IMAGE_URL_14) | ![Starting Ride](IMAGE_URL_15) |
+| ![Accepting Ride](screenshots/driver/driver-accept-ride.png) | ![Starting Ride](screenshots/driver/driver-start-ride1.png) | ![Starting Ride](screenshots/driver/driver-start-ride2.png) | ![Starting Ride](screenshots/driver/driver-start-ride3.png) |
 
 | Completing Ride |
 |:---:|
-| ![Completing Ride](IMAGE_URL_16) |
+| ![Completing Ride](screenshots/driver/driver-ride-complete1.png) | ![Completing Ride](screenshots/driver/driver-ride-complete2.png) |
+
 
 ## Technologies Used
 
