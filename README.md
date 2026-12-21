@@ -29,7 +29,7 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 
 | Login | Registration |
 |:---:|:---:|
-| ![Rider Login](screenshots/rider/rider_login1.png) | ![Rider Login](screenshots/rider/rider_login2.png) | ![Rider Login](screenshots/rider/rider_login3.png) | ![Rider Registration](screenshots/rider/rider_registration.png) |
+| ![Rider Login](screenshots/rider/rider-login1.png) | ![Rider Login](screenshots/rider/rider-login2.png) | ![Rider Login](screenshots/rider/rider-login3.png) | ![Rider Registration](screenshots/rider/rider-registration.png) |
 
 | Home Screen | Location Search |
 |:---:|:---:|
