@@ -23,6 +23,48 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 - Choose cash as the payment method.
 - Receive ride receipts.
 
+## Screenshots
+
+### Rider App
+
+| Login | Registration |
+|:---:|:---:|
+| ![Rider Login](screenshots/rider/rider_login1.png) | ![Rider Login](screenshots/rider/rider_login2.png) | ![Rider Login](screenshots/rider/rider_login3.png) | ![Rider Registration](screenshots/rider/rider_registration.png) |
+
+| Home Screen | Location Search |
+|:---:|:---:|
+| ![Rider Home](screenshots/rider/rider_home.png) | ![Location Search](screenshots/rider/rider_location_search.png) |
+
+| Nearby Drivers | Driver Details |
+|:---:|:---:|
+| ![Nearby Drivers](IMAGE_URL_5) | ![Driver Details](IMAGE_URL_6) |
+
+| Ride Booking | Ride Tracking |
+|:---:|:---:|
+| ![Ride Booking](IMAGE_URL_7) | ![Ride Tracking](IMAGE_URL_8) |
+
+| Ride Receipt |
+|:---:|
+| ![Ride Receipt](IMAGE_URL_9) |
+
+### Driver App
+
+| Login | Registration |
+|:---:|:---:|
+| ![Driver Login](IMAGE_URL_10) | ![Driver Registration](IMAGE_URL_11) |
+
+| Home Screen | Incoming Ride Request |
+|:---:|:---:|
+| ![Driver Home](IMAGE_URL_12) | ![Ride Request](IMAGE_URL_13) |
+
+| Accepting Ride | Starting Ride |
+|:---:|:---:|
+| ![Accepting Ride](IMAGE_URL_14) | ![Starting Ride](IMAGE_URL_15) |
+
+| Completing Ride |
+|:---:|
+| ![Completing Ride](IMAGE_URL_16) |
+
 ## Technologies Used
 
 - **Language:** Java
