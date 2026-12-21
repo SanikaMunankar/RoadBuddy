@@ -27,25 +27,29 @@ RoadBuddy is an Android ride-sharing application developed with two separate app
 
 ### Rider App
 
-| Login | Registration |
-|:---:|:---:|
-| ![Rider Login](screenshots/rider/rider-login1.png) | ![Rider Login](screenshots/rider/rider-login2.png) | ![Rider Login](screenshots/rider/rider-login3.png) | ![Rider Registration](screenshots/rider/rider-registration.png) |
+| Login 1 | Login 2 | Login 3 |
+|:---:|:---:|:---:|
+| ![Rider Login 1](screenshots/rider/rider-login1.png) | ![Rider Login 2](screenshots/rider/rider-login2.png) | ![Rider Login 3](screenshots/rider/rider-login3.png) |
 
-| Home Screen | Location Search |
-|:---:|:---:|
-| ![Rider Home](screenshots/rider/rider-home.png) | ![Location Search](screenshots/rider/rider-location-search.png) |
+| Registration | Home Screen | Location Search |
+|:---:|:---:|:---:|
+| ![Rider Registration](screenshots/rider/rider-registration.png) | ![Rider Home](screenshots/rider/rider-home.png) | ![Location Search](screenshots/rider/rider-location-search.png) |
 
-| Nearby Drivers | Driver Details |
-|:---:|:---:|
-| ![Nearby Drivers](screenshots/rider/rider-available-drivers.png) | ![Driver Details](screenshots/rider/rider-driver-info1.png) | ![Driver Details](screenshots/rider/rider-driver-info2.png) | ![Driver Details](screenshots/rider/rider-driver-info3.png) |
+| Nearby Drivers | Driver Details 1 | Driver Details 2 |
+|:---:|:---:|:---:|
+| ![Nearby Drivers](screenshots/rider/rider-available-drivers.png) | ![Driver Details 1](screenshots/rider/rider-driver-info1.png) | ![Driver Details 2](screenshots/rider/rider-driver-info2.png) |
 
-| Ride Booking | Ride Tracking |
-|:---:|:---:|
-| ![Ride Booking](screenshots/rider/rider-book-ride1.png) | ![Ride Booking](screenshots/rider/rider-book-ride2.png) | ![Ride Booking](screenshots/rider/rider-book-ride3.png) | ![Ride Tracking](screenshots/rider/rider-ride-tracking1.png) | ![Ride Tracking](screenshots/rider/rider-ride-tracking2.png) |
+| Driver Details 3 | Ride Booking 1 | Ride Booking 2 |
+|:---:|:---:|:---:|
+| ![Driver Details 3](screenshots/rider/rider-driver-info3.png) | ![Ride Booking 1](screenshots/rider/rider-book-ride1.png) | ![Ride Booking 2](screenshots/rider/rider-book-ride2.png) |
 
-| Ride Receipt |
-|:---:|
-| ![Ride Receipt](screenshots/rider/rider-ride-complete1.png) | ![Ride Receipt](screenshots/rider/rider-ride-complete2.png) |
+| Ride Booking 3 | Ride Tracking 1 | Ride Tracking 2 |
+|:---:|:---:|:---:|
+| ![Ride Booking 3](screenshots/rider/rider-book-ride3.png) | ![Ride Tracking 1](screenshots/rider/rider-ride-tracking1.png) | ![Ride Tracking 2](screenshots/rider/rider-ride-tracking2.png) |
+
+| Ride Receipt 1 | Ride Receipt 2 | |
+|:---:|:---:|:---:|
+| ![Ride Receipt 1](screenshots/rider/rider-ride-complete1.png) | ![Ride Receipt 2](screenshots/rider/rider-ride-complete2.png) | |
 
 ### Driver App
 
